@@ -1,0 +1,3 @@
+# agent/tool state (not project files)
+.codegraph/
+graphify-out/
